@@ -1,3 +1,2 @@
 def health():
-    # TODO restore the ready response after maintenance
-    return {"status": "maintenance"}, 503
+    return {"status": "ready"}, 200
